@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Map — The Pink Seagull</title>
+  <meta name="description" content="Site Map for The Pink Seagull, Lda.">
+  <link rel="icon" href="../pink.png" type="image/png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/legal.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="../logo.svg" alt="Pink Seagull"></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="../pt/mapa.html" class="nav-lang">PT</a>
+      </div>
+      <button class="menu-toggle" onclick="document.querySelector('.mobile-nav').classList.toggle('open')" aria-label="Menu">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav">
+      <a href="index.html" onclick="document.querySelector('.mobile-nav').classList.remove('open')">Home</a>
+      <a href="../pt/mapa.html" class="nav-lang">PT</a>
+    </div>
+  </nav>
+
+  <main class="legal-page">
+    <div class="legal-inner">
+      <h1>Site Map</h1>
+      <p class="legal-updated">thepinkseagull.com</p>
+
+      <h2>Main Pages</h2>
+      <ul>
+        <li><a href="index.html">Home Page</a></li>
+        <li><a href="index.html#portfolio">Portfolio</a> — App development examples</li>
+        <li><a href="index.html#about">About Us</a> — Our team and mission</li>
+        <li><a href="index.html#process">Process</a> — How we work</li>
+      </ul>
+
+      <h2>Legal Information</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="sitemap.html">Site Map</a> (this page)</li>
+      </ul>
+
+      <h2>Languages</h2>
+      <ul>
+        <li><a href="../pt/index.html">Português</a></li>
+        <li><a href="index.html">English</a></li>
+      </ul>
+
+      <h2>Contact</h2>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:geral@thepinkseagull.com">geral@thepinkseagull.com</a></li>
+        <li><strong>Location:</strong> Porto, Portugal</li>
+        <li><strong>Website:</strong> <a href="https://thepinkseagull.com">thepinkseagull.com</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-bottom">
+        <span>Copyright © 2026 The Pink Seagull, Lda. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="sitemap.html">Site Map</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

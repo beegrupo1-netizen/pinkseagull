@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pink Seagull — Desenvolvimento de Aplicações Móveis</title>
+  <meta name="description" content="A Pink Seagull desenvolve aplicações móveis para iOS e Android. Do conceito ao lançamento, criamos experiências digitais extraordinárias.">
+  <link rel="icon" href="../pink.png" type="image/png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/legal.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo"><img src="../logo.svg" alt="Pink Seagull"></a>
+      <div class="nav-links">
+        <a href="#portfolio">Portefólio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#processo">Processo</a>
+        <a href="../en/index.html" class="nav-lang">EN</a>
+      </div>
+      <button class="menu-toggle" onclick="document.querySelector('.mobile-nav').classList.toggle('open')" aria-label="Menu">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav">
+      <a href="#portfolio" onclick="document.querySelector('.mobile-nav').classList.remove('open')">Portefólio</a>
+      <a href="#sobre" onclick="document.querySelector('.mobile-nav').classList.remove('open')">Sobre</a>
+      <a href="#processo" onclick="document.querySelector('.mobile-nav').classList.remove('open')">Processo</a>
+      <a href="../en/index.html" class="nav-lang">EN</a>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero">
+    <p class="hero-overline">Pink Seagull</p>
+    <h1>Transformamos ideias<br>em <em>aplicações móveis.</em></h1>
+    <p class="hero-sub">Do conceito ao lançamento, criamos experiências digitais extraordinárias para iOS e Android.</p>
+    <div class="link-group">
+      <a href="#portfolio" class="link-more">Saiba mais <span class="arrow">›</span></a>
+      <a href="mailto:geral@thepinkseagull.com" class="link-more">Fale connosco <span class="arrow">›</span></a>
+    </div>
+  </section>
+
+  <!-- ==================== APP SHOWCASE ==================== -->
+  <section class="tile tile-full tile-gray" id="portfolio">
+    <div class="tile-inner fade-in">
+      <h2>Apps que resolvem<br>problemas <em>reais.</em></h2>
+      <p class="tile-sub">Criamos aplicações para diferentes indústrias — do agendamento à gestão, cada app é pensada para o utilizador final.</p>
+      <div class="link-group" style="margin-bottom: 20px;">
+        <a href="mailto:geral@thepinkseagull.com" class="link-more">Comece o seu projeto <span class="arrow">›</span></a>
+      </div>
+
+      <div class="device-showcase">
+
+        <!-- iPhone: Glamour Studio — Rosa/Cream -->
+        <div class="device-card">
+          <div class="device-phone">
+            <div class="device-screen">
+              <div class="app-ui" style="background:linear-gradient(180deg,#fff5f7 0%,#fff0f3 100%);">
+                <div class="app-status" style="color:#b4637a;"><span>9:41</span><div class="app-status-icons"><span style="background:#b4637a;"></span><span style="background:#b4637a;"></span></div></div>
+                <div style="margin:6px 14px 10px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#e11d74,#f472b6);color:white;">
+                  <div style="font-size:7px;opacity:0.8;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;">Bem-vinda de volta</div>
+                  <div style="font-size:14px;font-weight:700;">Glamour Studio</div>
+                  <div style="font-size:8px;opacity:0.85;margin-top:2px;">12 marcações para hoje ✨</div>
+                </div>
+                <div class="app-cards">
+                  <div class="app-card-mini" style="background:white;box-shadow:0 2px 8px rgba(225,29,116,0.08);border-radius:14px;"><span class="num" style="color:#e11d74;">12</span><span class="label" style="color:#b4637a;">Hoje</span></div>
+                  <div class="app-card-mini" style="background:white;box-shadow:0 2px 8px rgba(225,29,116,0.08);border-radius:14px;"><span class="num" style="color:#e11d74;">48</span><span class="label" style="color:#b4637a;">Semana</span></div>
+                  <div class="app-card-mini" style="background:white;box-shadow:0 2px 8px rgba(225,29,116,0.08);border-radius:14px;"><span class="num" style="color:#e11d74;">€2.4k</span><span class="label" style="color:#b4637a;">Receita</span></div>
+                </div>
+                <div class="app-section-title" style="color:#6b2140;">Próximas Marcações</div>
+                <div class="app-list">
+                  <div class="app-list-item" style="border-color:rgba(225,29,116,0.08);">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#f9a8d4,#ec4899);border-radius:12px;"></div>
+                    <div class="app-list-text"><strong style="color:#4a1530;">Ana Silva</strong><span style="color:#b4637a;">Corte + Brushing • 10:30</span></div>
+                    <div class="app-list-action" style="background:#e11d74;color:white;border-radius:20px;">Confirmar</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(225,29,116,0.08);">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#c4b5fd,#a78bfa);border-radius:12px;"></div>
+                    <div class="app-list-text"><strong style="color:#4a1530;">Maria Santos</strong><span style="color:#b4637a;">Coloração • 11:00</span></div>
+                    <div class="app-list-action" style="background:rgba(225,29,116,0.08);color:#e11d74;border-radius:20px;">✓</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(225,29,116,0.08);">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#93c5fd,#60a5fa);border-radius:12px;"></div>
+                    <div class="app-list-text"><strong style="color:#4a1530;">Joana Costa</strong><span style="color:#b4637a;">Manicure • 14:00</span></div>
+                    <div class="app-list-action" style="background:#e11d74;color:white;border-radius:20px;">Confirmar</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(225,29,116,0.08);">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#fde68a,#fbbf24);border-radius:12px;"></div>
+                    <div class="app-list-text"><strong style="color:#4a1530;">Inês Pereira</strong><span style="color:#b4637a;">Madeixas • 15:30</span></div>
+                    <div class="app-list-action" style="background:rgba(225,29,116,0.08);color:#e11d74;border-radius:20px;">✓</div>
+                  </div>
+                </div>
+                <div class="app-tabs" style="background:#fff5f7;border-color:rgba(225,29,116,0.08);">
+                  <div class="app-tab active" style="color:#e11d74;"><div class="app-tab-icon" style="background:#e11d74;border-radius:6px;"></div>Agenda</div>
+                  <div class="app-tab" style="color:#cba0ae;"><div class="app-tab-icon" style="background:#e8c5cf;border-radius:6px;"></div>Clientes</div>
+                  <div class="app-tab" style="color:#cba0ae;"><div class="app-tab-icon" style="background:#e8c5cf;border-radius:6px;"></div>Serviços</div>
+                  <div class="app-tab" style="color:#cba0ae;"><div class="app-tab-icon" style="background:#e8c5cf;border-radius:50%;"></div>Perfil</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-home"></div>
+          </div>
+          <div class="device-card-label">
+            <h3>Reservas Cabeleireiro</h3>
+            <p>Agendamento e gestão de salões</p>
+          </div>
+        </div>
+
+        <!-- iPad: Mesa Reservada — Dark/Amber -->
+        <div class="device-card">
+          <div class="device-tablet">
+            <div class="device-screen">
+              <div class="app-ui" style="background:#141414;color:#f5f5f5;">
+                <div class="app-status" style="color:#a3a3a3;"><span>9:41</span><div class="app-status-icons"><span style="background:#a3a3a3;"></span><span style="background:#a3a3a3;"></span></div></div>
+                <div class="app-header"><h5 style="color:#ffffff;">Mesa Reservada</h5><p style="color:#737373;">Gestão de Restaurante</p></div>
+                <div class="app-cards">
+                  <div class="app-card-mini" style="background:#1e1e1e;border-radius:14px;"><span class="num" style="color:#f59e0b;">24</span><span class="label" style="color:#a3a3a3;">Reservas</span></div>
+                  <div class="app-card-mini" style="background:#1e1e1e;border-radius:14px;"><span class="num" style="color:#f59e0b;">86</span><span class="label" style="color:#a3a3a3;">Lugares</span></div>
+                  <div class="app-card-mini" style="background:#1e1e1e;border-radius:14px;"><span class="num" style="color:#22c55e;">92%</span><span class="label" style="color:#a3a3a3;">Ocupação</span></div>
+                </div>
+                <div class="app-section-title" style="color:#d4d4d4;">Reservas de Hoje</div>
+                <div class="app-list">
+                  <div class="app-list-item" style="border-color:rgba(255,255,255,0.06);">
+                    <div class="app-list-avatar square" style="background:linear-gradient(135deg,#f59e0b,#d97706);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#fafafa;">Pedro Martins • 4 pax</strong><span style="color:#737373;">Mesa 7 • 12:30 • Almoço</span></div>
+                    <div class="app-list-action" style="background:rgba(34,197,94,0.15);color:#22c55e;border-radius:20px;">Confirmado</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(255,255,255,0.06);">
+                    <div class="app-list-avatar square" style="background:linear-gradient(135deg,#fb923c,#ea580c);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#fafafa;">Grupo Empresarial • 8 pax</strong><span style="color:#737373;">Sala Privada • 13:00 • Almoço</span></div>
+                    <div class="app-list-action" style="background:rgba(245,158,11,0.15);color:#f59e0b;border-radius:20px;">Pendente</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(255,255,255,0.06);">
+                    <div class="app-list-avatar square" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#fafafa;">Sofia &amp; Ricardo • 2 pax</strong><span style="color:#737373;">Mesa 3 • 20:00 • Jantar</span></div>
+                    <div class="app-list-action" style="background:rgba(34,197,94,0.15);color:#22c55e;border-radius:20px;">Confirmado</div>
+                  </div>
+                  <div class="app-list-item" style="border-color:rgba(255,255,255,0.06);">
+                    <div class="app-list-avatar square" style="background:linear-gradient(135deg,#a855f7,#9333ea);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#fafafa;">Aniversário Lara • 12 pax</strong><span style="color:#737373;">Terraço • 20:30 • Jantar</span></div>
+                    <div class="app-list-action" style="background:rgba(168,85,247,0.15);color:#a855f7;border-radius:20px;">Especial</div>
+                  </div>
+                </div>
+                <div class="app-tabs" style="background:#141414;border-color:rgba(255,255,255,0.06);">
+                  <div class="app-tab active" style="color:#f59e0b;"><div class="app-tab-icon" style="background:#f59e0b;border-radius:6px;"></div>Reservas</div>
+                  <div class="app-tab" style="color:#525252;"><div class="app-tab-icon" style="background:#404040;border-radius:6px;"></div>Mesas</div>
+                  <div class="app-tab" style="color:#525252;"><div class="app-tab-icon" style="background:#404040;border-radius:6px;"></div>Menu</div>
+                  <div class="app-tab" style="color:#525252;"><div class="app-tab-icon" style="background:#404040;border-radius:50%;"></div>Config</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-home"></div>
+          </div>
+          <div class="device-card-label">
+            <h3>Booking Restaurante</h3>
+            <p>Reservas de mesa e menu digital</p>
+          </div>
+        </div>
+
+        <!-- iPhone: DentCare — Branco/Teal -->
+        <div class="device-card">
+          <div class="device-phone">
+            <div class="device-screen">
+              <div class="app-ui" style="background:#ffffff;">
+                <div class="app-status" style="color:#0d9488;"><span>9:41</span><div class="app-status-icons"><span style="background:#0d9488;"></span><span style="background:#0d9488;"></span></div></div>
+                <div style="margin:4px 14px 10px;text-align:center;">
+                  <div style="width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#14b8a6,#0d9488);margin:0 auto 6px;"></div>
+                  <div style="font-size:14px;font-weight:700;color:#0f172a;">DentCare</div>
+                  <div style="font-size:7px;color:#94a3b8;">Clínica Dentária</div>
+                </div>
+                <div class="app-search" style="background:#f0fdfa;color:#5eead4;margin:4px 14px 10px;border:1px solid #ccfbf1;">⌕ Pesquisar paciente...</div>
+                <div class="app-section-title" style="color:#0f172a;">Horários Disponíveis</div>
+                <div class="app-slots">
+                  <div class="app-slot" style="background:#f0fdfa;color:#0d9488;">09:00</div>
+                  <div class="app-slot" style="background:#f1f5f9;color:#cbd5e1;text-decoration:line-through;">09:30</div>
+                  <div class="app-slot" style="background:#f0fdfa;color:#0d9488;">10:00</div>
+                  <div class="app-slot" style="background:#f1f5f9;color:#cbd5e1;text-decoration:line-through;">10:30</div>
+                  <div class="app-slot" style="background:#0d9488;color:white;font-weight:600;">11:00</div>
+                  <div class="app-slot" style="background:#f0fdfa;color:#0d9488;">11:30</div>
+                  <div class="app-slot" style="background:#f1f5f9;color:#cbd5e1;text-decoration:line-through;">14:00</div>
+                  <div class="app-slot" style="background:#f0fdfa;color:#0d9488;">14:30</div>
+                  <div class="app-slot" style="background:#f0fdfa;color:#0d9488;">15:00</div>
+                </div>
+                <div class="app-btn" style="background:#0d9488;border-radius:12px;">Confirmar — 11:00</div>
+                <div class="app-section-title" style="color:#0f172a;">Próximas Consultas</div>
+                <div class="app-list">
+                  <div class="app-list-item" style="border-color:#f0fdfa;">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#5eead4,#14b8a6);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#0f172a;">Limpeza Dentária</strong><span style="color:#94a3b8;">Dr. Carvalho • 10 Mar, 11:00</span></div>
+                  </div>
+                  <div class="app-list-item" style="border-color:#f0fdfa;">
+                    <div class="app-list-avatar" style="background:linear-gradient(135deg,#a5b4fc,#818cf8);border-radius:10px;"></div>
+                    <div class="app-list-text"><strong style="color:#0f172a;">Revisão Ortodontia</strong><span style="color:#94a3b8;">Dra. Ferreira • 24 Mar, 15:00</span></div>
+                  </div>
+                </div>
+                <div class="app-tabs" style="background:#ffffff;border-color:#f0fdfa;">
+                  <div class="app-tab" style="color:#94a3b8;"><div class="app-tab-icon" style="background:#e2e8f0;border-radius:6px;"></div>Inicio</div>
+                  <div class="app-tab active" style="color:#0d9488;"><div class="app-tab-icon" style="background:#0d9488;border-radius:6px;"></div>Marcar</div>
+                  <div class="app-tab" style="color:#94a3b8;"><div class="app-tab-icon" style="background:#e2e8f0;border-radius:6px;"></div>Histórico</div>
+                  <div class="app-tab" style="color:#94a3b8;"><div class="app-tab-icon" style="background:#e2e8f0;border-radius:50%;"></div>Perfil</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-home"></div>
+          </div>
+          <div class="device-card-label">
+            <h3>Clínica Dentária</h3>
+            <p>Marcações e histórico clínico</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="tile tile-full tile-accent-dark" id="sobre">
+    <div class="tile-inner fade-in">
+      <div class="split">
+        <div class="split-image">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80&auto=format" alt="Tecnologia moderna">
+        </div>
+        <div class="split-text">
+          <h2>Paixão por tecnologia.<br><em>Dedicação ao detalhe.</em></h2>
+          <p>Somos uma equipa apaixonada por tecnologia e inovação, dedicada a criar aplicações móveis que transformam negócios e melhoram a vida das pessoas.</p>
+          <p>Acreditamos que a tecnologia, quando bem aplicada, tem o poder de transformar indústrias inteiras — e é isso que fazemos todos os dias.</p>
+          <div class="link-group" style="justify-content:flex-start; margin-top:20px;">
+            <a href="mailto:geral@thepinkseagull.com" class="link-more">Trabalhe connosco <span class="arrow">›</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TECHNOLOGY ==================== -->
+  <section class="tile tile-full tile-dark">
+    <div class="tile-inner fade-in">
+      <div class="split split-reverse">
+        <div class="split-image">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&q=80&auto=format" alt="Desenvolvimento de app móvel">
+        </div>
+        <div class="split-text">
+          <h2>Ferramentas de<br><em>última geração.</em></h2>
+          <p>Utilizamos as tecnologias mais avançadas do mercado — Swift, Kotlin, React Native, Flutter — para criar aplicações rápidas, seguras e escaláveis.</p>
+          <p>Cada projeto é desenvolvido com arquiteturas modernas e boas práticas que garantem longevidade e facilidade de manutenção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROCESS ==================== -->
+  <section class="tile tile-full tile-black" id="processo">
+    <div class="tile-inner fade-in">
+      <h2>Do primeiro contacto<br>ao <em>lançamento.</em></h2>
+      <p class="tile-sub">Simples e transparente, em cada etapa.</p>
+      <div class="link-group" style="margin-bottom: 20px;">
+        <a href="mailto:geral@thepinkseagull.com" class="link-more">Comece agora <span class="arrow">›</span></a>
+      </div>
+      <div class="process-row">
+        <div class="process-item">
+          <div class="process-num">01</div>
+          <h4>Descoberta</h4>
+          <p>Ouvimos as suas necessidades e definimos a estratégia ideal.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">02</div>
+          <h4>Design</h4>
+          <p>Wireframes e protótipos interativos para validar ideias.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">03</div>
+          <h4>Desenvolvimento</h4>
+          <p>Construção ágil com entregas incrementais e comunicação contínua.</p>
+        </div>
+        <div class="process-item">
+          <div class="process-num">04</div>
+          <h4>Lançamento</h4>
+          <p>Publicação nas lojas com otimização ASO e suporte contínuo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BANNER 2 ==================== -->
+  <section class="tile tile-full tile-black" style="padding-top:0;">
+    <div class="banner fade-in">
+      <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=1200&q=80&auto=format" alt="Dispositivos Apple">
+      <div class="banner-overlay">
+        <h3>Experiências que<br>fazem a diferença.</h3>
+        <p>Criamos apps que as pessoas adoram usar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-note">The Pink Seagull, Lda. desenvolve aplicações móveis para iOS e Android. As funcionalidades apresentadas são exemplos ilustrativos.</p>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <a href="#" class="footer-logo"><img src="../logo.svg" alt="Pink Seagull"></a>
+          <p>Desenvolvimento de<br>Aplicações Móveis</p>
+        </div>
+        <div class="footer-col">
+          <h5>Serviços</h5>
+          <a href="mailto:geral@thepinkseagull.com">Apps iOS &amp; Android</a>
+          <a href="mailto:geral@thepinkseagull.com">UI/UX Design</a>
+          <a href="mailto:geral@thepinkseagull.com">Multiplataforma</a>
+          <a href="mailto:geral@thepinkseagull.com">Consultoria</a>
+        </div>
+        <div class="footer-col">
+          <h5>Empresa</h5>
+          <a href="#sobre">Sobre Nós</a>
+          <a href="#processo">Processo</a>
+          <a href="#portfolio">Portefólio</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contacto</h5>
+          <a href="mailto:geral@thepinkseagull.com">geral@thepinkseagull.com</a>
+          <a href="tel:+351000000000">+351 XXX XXX XXX</a>
+          <span style="font-size:12px;color:var(--gray);">Porto, Portugal</span>
+        </div>
+        <div class="footer-col">
+          <h5>Idioma</h5>
+          <a href="../pt/index.html">Português</a>
+          <a href="../en/index.html">English</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright © 2026 The Pink Seagull, Lda. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Utilização</a>
+          <a href="mapa.html">Mapa do Site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Banner -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-inner">
+      <div class="cookie-text">
+        <p>Este website utiliza cookies para melhorar a sua experiência de navegação. Ao continuar, concorda com a nossa <a href="privacidade.html">Política de Privacidade</a>.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="cookie-btn cookie-btn-reject" onclick="rejectCookies()">Rejeitar</button>
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Aceitar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll reveal -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Cookie consent
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieBanner').classList.add('hidden');
+    }
+    function rejectCookies() {
+      localStorage.setItem('cookieConsent', 'rejected');
+      document.getElementById('cookieBanner').classList.add('hidden');
+    }
+    if (localStorage.getItem('cookieConsent')) {
+      document.getElementById('cookieBanner').classList.add('hidden');
+    }
+  </script>
+
+</body>
+</html>
